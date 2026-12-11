@@ -85,8 +85,6 @@ testing/CI policy, and release model.
   Document the local commands and CI behavior in the README.
 - Keep CI proportionate to the project and use it to run real tests, not
   just environment or image checks.
-- Do not add abstractions, validators, dependencies, or CI jobs without a
-  concrete requirement.
 
 ## Branching and releases
 
